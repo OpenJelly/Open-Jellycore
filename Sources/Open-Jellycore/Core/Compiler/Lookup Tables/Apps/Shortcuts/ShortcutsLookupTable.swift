@@ -1477,6 +1477,11 @@ ActionPreset(path: "WFEncodeMode", value: "Encode"),
                                 Get the current focus active.
                                 """, lowestCompatibleHost: .iOS16, presets: [
 
+                                ]),
+  "findHealthSamples": Action<FindHealthSamplesParameter>(name: "Find Health Samples", identifier: "is.workflow.actions.filter.health.quantity", correctTypedFunction: "findHealthSamples", description: """
+                                Finds Health samples (e.g. Sleep Analysis, Steps, Heart Rate) matching the given criteria. Filter, sort, and limit conditions currently need to be configured in the Shortcuts app after import, matching how Filter Music/Photos/Files behave.
+                                """, lowestCompatibleHost: .iOS14, presets: [
+
                                 ])
 
     ]
