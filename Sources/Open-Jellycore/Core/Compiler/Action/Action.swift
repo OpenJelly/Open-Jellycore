@@ -56,8 +56,7 @@ struct Action<ParameterType: ParameterProtocol>: AnyAction {
     func build(call: [FunctionCallParameterItem], magicVariable: Variable?, scopedVariables: [Variable]) -> WFAction {
         for parameter in call {
             if parameter.slotName == nil {
-                // TODO: Get the proper slot names
-                EventReporter.shared.reportError(error: .missingParameterName(function: name, name: "PLACEHOLDER"), node: parameter)
+                EventReporter.shared.reportError(error: .missingParameterName(function: name, name: parameter.content), node: parameter)
             }
         }
                 
